@@ -1,0 +1,14 @@
+# Create .gitignore
+cat << 'EOF' > .gitignore
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/
+data/interim/
+data/processed/
+models/artifacts/*.joblib
+models/neural_net/*.pt
+.env
+kaggle.json
+EOF
